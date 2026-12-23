@@ -81,7 +81,7 @@ public class HomeController implements Initializable {
     @FXML
     public void OnFetchBtnClicked(ActionEvent event) throws IOException {
         Main m = new Main();
-        m.changeScene("transliterate.fxml");
+        m.changeScene("Transliterate.fxml");
 
     }
     @FXML
