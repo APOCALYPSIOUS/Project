@@ -18,7 +18,7 @@ import java.util.ArrayList;
 
 public class YoutubeApiControl {
     private String user;
-    private static final String DEVELOPER_KEY = "AIzaSyA1UJJ_Tg-PeAMV5DSsqdklcFihIXQy_mY";
+    private static final String DEVELOPER_KEY = System.getenv("YOUTUBE_API_KEY");
     private static final String APPLICATION_NAME = "//youtube.googleapis.com/youtube/v3/commentThreads?part=id%2Csnippet";
     private static final JsonFactory JSON_FACTORY = GsonFactory.getDefaultInstance();
 
